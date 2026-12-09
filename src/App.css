@@ -36,3 +36,44 @@
     transform: rotate(360deg);
   }
 }
+
+.palette-dropdown {
+  position: relative;
+}
+
+.palette-menu {
+  position: absolute;
+  right: 0;
+  top: 110%;
+  min-width: 170px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  padding: 6px 0;
+  z-index: 1000;
+}
+
+.palette-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 14px;
+  background: none;
+  border: none;
+  text-align: left;
+  color: #000;
+  cursor: pointer;
+}
+
+.palette-item:hover {
+  background-color: #f1f1f1;
+}
+
+.palette-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #999;
+}
